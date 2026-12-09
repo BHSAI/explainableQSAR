@@ -56,6 +56,7 @@ Run the five-times repeated five-fold cross-validation to identify the best mode
 python train_and_test.py --train datasets/preprocessed_data/train_df.csv \
                          --test datasets/preprocessed_data/test_df.csv \
                          --results results/cv_results \
+                         --output results/final_model \
                          --models "DMPNN;LightGBM[default_loss],KNN,SVM,Bayesian,LogisticRegression,RandomForest,XGBoost,TabPFN" \
                          --cv_only
 ```
