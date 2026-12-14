@@ -152,6 +152,7 @@ seaborn==0.13.2
 setuptools==82.0.1
 shellingham==1.5.4
 six==1.17.0
+skrub==0.10.1
 SQLAlchemy==2.0.49
 statsmodels==0.14.6
 sympy==1.14.0
